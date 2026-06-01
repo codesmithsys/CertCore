@@ -1,3 +1,5 @@
+<img width="1581" height="786" alt="CertCore" src="https://github.com/user-attachments/assets/ad587083-ed03-44b5-a400-799f3c046701" />
+
 # CertCore
 
 CertCore is a Laravel SaaS for SSL certificate generation and management. It includes registration, login, subscription plans, Paystack checkout plumbing, domain ownership verification, certificate file storage/downloads, manual renewal, expiry reminder logging, and an admin dashboard.
